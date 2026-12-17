@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "session_id": "1797425734846_1f8ja",
+  "source": "vscode",
+  "pid": 22236,
+  "started_at": "2026-12-16T12:55:35.288Z",
+  "ended_at": "2026-12-17T18:10:10.755Z",
+  "exit_code": 1,
+  "status": "failed",
+  "interactive": true,
+  "provider": "cline",
+  "model": "cline-free/nemotron-3.5-super-vl",
+  "cwd": "c:\\Users\\Hatred\\Desktop\\imHuman",
+  "workspace_root": "c:\\Users\\Hatred\\Desktop\\imHuman",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Изучи файл @ARCHITECTURE_SPEC.md в корне проекта. Мы создаем прототип AI-персонажа \"Живой собеседник\" (бармен из центра",
+  "metadata": {
+    "sessionHistoryOrigin": {
+      "mode": "user",
+      "version": "4.1.28"
+    },
+    "size": 23267,
+    "title": "Изучи файл @ARCHITECTURE_SPEC.md в корне проекта. Мы создаем прототип AI-персонажа \"Живой собеседник\" (бармен из центра",
+    "isFavorited": false,
+    "totalCost": 0,
+    "tokensIn": 3968034,
+    "tokensOut": 165391,
+    "cacheWrites": 0,
+    "cacheReads": 52360480,
+    "modelId": "nvidia/nemotron-3.5-lightning-free",
+    "legacyTask": false,
+    "aggregatedAgentsCost": 0,
+    "usage": {
+      "inputTokens": 56328514,
+      "outputTokens": 165391,
+      "cacheReadTokens": 52360480,
+      "cacheWriteTokens": 0,
+      "totalCost": 0
+    },
+    "aggregateUsage": {
+      "inputTokens": 56328514,
+      "outputTokens": 165391,
+      "cacheReadTokens": 52360480,
+      "cacheWriteTokens": 0,
+      "totalCost": 0
+    },
+    "terminal_marker": "failed_external_process_exit",
+    "terminal_marker_at": "2026-12-17T18:10:10.755Z",
+    "terminal_marker_pid": 22236,
+    "terminal_marker_source": "stale_session_reconciler"
+  },
+  "messages_path": "C:\\Users\\Hatred\\.cline\\data\\sessions\\1797425734846_1f8ja\\1797425734846_1f8ja.messages.json"
+}

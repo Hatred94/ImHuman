@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Живой собеседник — Артем, бармен «Застава»</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <div class="header-avatar">А</div>
+      <div class="header-info">
+        <h1>Живой собеседник</h1>
+        <p>Артем • Бармен «Застава», Китай-город</p>
+      </div>
+    </div>
+    <div class="header-right">
+      <span id="modeBadge" class="mode-badge">Режим: <span id="modeText">MOCK</span></span>
+      <button id="resetBtn" class="reset-btn">Сбросить адаптацию</button>
+    </div>
+  </header>
+
+  <div class="mobile-tabs">
+    <div class="tab-bar">
+      <button id="tab-chat" class="mob-tab active">Чат</button>
+      <button id="tab-persona" class="mob-tab">Персонаж</button>
+      <button id="tab-inspect" class="mob-tab">Адаптация</button>
+    </div>
+  </div>
+
+  <div class="app-layout">
+    <aside id="panel-world" class="panel panel-world active">
+      <div class="profile-card">
+        <div class="profile-avatar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="8" r="7"/>
+            <path d="M5 21v-3a4 4 0 014-4h6a4 4 0 014 4v3"/>
+          </svg>
+          <span class="status-dot"></span>
+        </div>
+        <h2>Артем</h2>
+        <p class="sub">32 года • Бармен</p>
+        <p class="loc">«Застава», Китай-город, Москва</p>
+        <div class="bio">
+          <h3>О себе</h3>
+          <p>Родился и вырос в Москве. Закончил колледж сервиса, работал в сетевых барах, полгода назад открыл своё авторское заведение «Застава» с акцентом на настойки и классические коктейли.</p>
+        </div>
+      </div>
+      <div class="friends-box">
+        <h3>Друзья и коллеги</h3>
+        <div id="friendsList"></div>
+      </div>
+      <div class="state-box">
+        <h3>Состояние сейчас</h3>
+        <div class="state-row"><span class="label">Настроение</span><span id="moodValue" class="value">0.0</span></div>
+        <div class="state-progress"><div id="moodBar" class="fill mood"></div></div>
+        <div class="state-row"><span class="label">Энергия</span><span id="energyValue" class="value">70</span></div>
+        <div class="state-progress"><div id="energyBar" class="fill energy"></div></div>
+      </div>
+      <button id="skipTimeBtn" class="skip-btn">⏭ Промотать время (+1 день)</button>
+      <div class="events-box">
+        <h3>Лента событий</h3>
+        <div id="lifeEventsList"></div>
+      </div>
+      <div class="news-box">
+        <h3>Новости Москвы</h3>
+        <div id="newsList"></div>
+        <button id="refreshNewsBtn" class="refresh-news-btn">Обновить ленту</button>
+      </div>
+    </aside>
+
+    <main id="panel-chat" class="panel panel-chat active" role="main">
+      <div id="chatScroll" class="chat-scroll">
+        <div id="messagesContainer" class="messages-container"></div>
+      </div>
+      <div id="typingIndicator" class="typing-indicator hidden">
+        <span>Артем набирает…</span>
+        <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+      </div>
+      <div id="errorContainer" class="error-banner hidden">Ошибка соединения. Переписка сохранена.</div>
+
+      <form id="chatForm" class="chat-form">
+        <div class="chat-input-row">
+          <input id="messageInput" type="text" placeholder="Напишите бармену…" autocomplete="off">
+          <button id="sendBtn" type="submit">Отправить</button>
+        </div>
+        <div id="feedbackButtons" class="feedback-buttons hidden">
+          <button type="button" id="fbShorter">Короче</button>
+          <button type="button" id="fbLonger">Подробнее</button>
+          <button type="button" id="fbLess">Меньше инициативы</button>
+          <button type="button" id="fbMore">Больше инициативы</button>
+        </div>
+      </form>
+    </main>
+
+    <aside id="panel-inspector" class="panel panel-inspector">
+      <h2>Инспектор адаптации</h2>
+      <details>
+        <summary>Веса тем</summary>
+        <div class="inspector-content">
+          <div id="topicWeightsList"></div>
+        </div>
+      </details>
+      <details>
+        <summary>Лог изменений</summary>
+        <div class="inspector-content">
+          <div class="log-list" id="adaptationLogsList"></div>
+        </div>
+      </details>
+      <div class="memory-box">
+        <h3>Память</h3>
+        <div>
+          <div>
+            <h4>Факты о пользователе</h4>
+            <div id="userFactsList"></div>
+          </div>
+          <div>
+            <h4>События жизни</h4>
+            <div id="memLifeEventsList"></div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div id="toastContainer" class="toast-container"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
